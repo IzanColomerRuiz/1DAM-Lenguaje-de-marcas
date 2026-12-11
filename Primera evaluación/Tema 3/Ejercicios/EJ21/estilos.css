@@ -1,0 +1,19 @@
+ul.sinElemento li {
+    list-style-type: none;
+}
+
+ul.circuloVacio li {
+    list-style-type: circle;
+}
+
+ul.cuadrado li {
+    list-style-type: square;
+}
+
+ol.romano li {
+    list-style-type: lower-roman;
+}
+
+ol.letras li {
+    list-style-type: lower-greek;
+}

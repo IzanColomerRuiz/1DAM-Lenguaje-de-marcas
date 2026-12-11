@@ -1,0 +1,99 @@
+/* Tipografía general */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    text-align: center;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Colores de texto requeridos para <p> y <span> */
+p {
+    color: #333333;
+    line-height: 1.5;
+}
+
+span {
+    color: #d35400;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+/* Contenedor global */
+.contenedor-principal {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Cajas de contenido base */
+.caja-contenido {
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+/* --- APLICACIÓN DE FLOAT --- */
+
+/* Logo flotando a la izquierda en la cabecera */
+.logo-flotante {
+    float: left;
+    margin-right: 20px;
+    border-radius: 8px;
+}
+
+/* La cabecera alinea su texto a la izquierda para rodear el logo */
+.texto-cabecera {
+    text-align: left;
+}
+
+/* Columnas flotantes para el contenido principal */
+.flotar-izquierda {
+    float: left;
+    width: 65%; /* Ocupa el 65% del ancho */
+}
+
+.flotar-derecha {
+    float: right;
+    width: 32%; /* Ocupa el 32% del ancho dejando un pequeño margen */
+}
+
+/* Clearfix para evitar que los contenedores colapsen por los floats */
+.clearfix::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+/* --- COLORES DE FONDO DISTINTOS --- */
+
+#info-restaurante {
+    background-color: #ffffff; /* Blanco */
+}
+
+.seccion-menu {
+    background-color: #fff8e1; /* Amarillo claro */
+}
+
+.seccion-precio {
+    background-color: #e8f5e9; /* Verde claro */
+}
+
+/* Estilos de tabla y lista */
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 90%;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #cccccc;
+}
+
+ul {
+    text-align: left;
+    display: inline-block;
+}

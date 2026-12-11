@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Presentación Personal — Multimedia</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Izan Colomer Ruiz</h1>
+        <nav aria-label="Navegación principal">
+            <a href="#intro" class="nav-item">Inicio</a>
+            <a href="#multimedia" class="nav-item">Multimedia</a>
+            <a href="#hitos" class="nav-item">Hitos</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="intro" aria-labelledby="titulo-intro">
+            <h2 id="titulo-intro">Sobre mí</h2>
+            <article>
+                <p>Breve presentación en 3–5 líneas. Indica tu rol, intereses y objetivos.</p>
+                <p>Habilidades: <span class="tag">HTML</span> <span class="tag">CSS</span> <span class="tag">Trabajo en
+                        equipo</span></p>
+                <a class="btn" href="#" aria-label="Descargar CV en PDF">Descargar CV</a>
+            </article>
+        </section>
+
+        <section id="multimedia" aria-labelledby="titulo-multimedia">
+            <h2 id="titulo-multimedia">Mi presentación en vídeo y audio</h2>
+
+            <article class="media">
+                <div class="media-frame">
+                    <!-- Vídeo (100% del contenedor) -->
+                    <video controls src="media/presentacion.mp4">
+                        Tu navegador no soporta el elemento video.
+                    </video>
+                </div>
+
+                <div class="media-frame">
+                    <!-- Audio (100% del contenedor) -->
+                    <audio controls src="media/voz.mp3">
+                        Tu navegador no soporta el elemento audio.
+                    </audio>
+                </div>
+            </article>
+        </section>
+
+        <aside id="datos-rapidos" aria-labelledby="titulo-aside">
+            <h2 id="titulo-aside">Datos rápidos</h2>
+            <ul>
+                <li>Ciudad: Valencia</li>
+                <li>Rol: Estudiante de DAM/DAW</li>
+                <li>Intereses: Web, móvil, UX</li>
+                <li>Email: nombre@ejemplo.com</li>
+            </ul>
+            <h3>Enlaces</h3>
+            <p>
+                <a href="#" class="nav-item-mini">GitHub</a>
+                <a href="#" class="nav-item-mini">LinkedIn</a>
+                <a href="#" class="nav-item-mini">Portfolio</a>
+            </p>
+        </aside>
+
+        <section id="hitos" aria-labelledby="titulo-hitos">
+            <h2>Hitos</h2>
+            <ul>
+                <li>Proyecto 1 - <span class="tag">Frontend</span></li>
+                <li>Proyecto 2 - <span class="tag">Mobile</span></li>
+                <li>Proyecto 3 - <span class="tag">Docencia</span></li>
+            </ul>
+        </section>
+
+        <section id="contacto">
+            <article id="formulario">
+                <fieldset>
+                    <legend>Contacto</legend>
+                    <form action="#">
+                        <label for="nombre">Nombre: </label>
+                        <input type="text" id="nombre">
+                        <br><br>
+
+                        <label for="apellidos">Apellidos: </label>
+                        <input type="text" id="apellidos">
+                        <br><br>
+
+                        <label for="telefono">Teléfono: </label>
+                        <input type="tel" id="telefono">
+                        <br><br>
+
+                        <label for="email">Correo: </label>
+                        <input type="email" id="email">
+                        <br><br>
+
+                        <label for="mensaje">Mensaje: </label>
+                        <br>
+                        <textarea id="mensaje" cols="50" rows="15"></textarea>
+                        <br><br>
+
+                        <input type="submit" class="btn">
+                    </form>
+                </fieldset>
+            </article>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2025 · Presentación personal educativa</p>
+    </footer>
+</body>
+
+</html>

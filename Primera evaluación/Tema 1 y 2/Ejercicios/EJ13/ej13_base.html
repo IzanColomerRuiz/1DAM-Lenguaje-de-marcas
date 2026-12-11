@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de registro - Mi web</title>
+</head>
+<body>
+    <fieldset style="border: 1px solid black; background-color: #b2ccff; border-radius: 5px;">
+        <form method="GET" action="">
+            <label><b>Nombre:</b></label>
+            <br>
+            <input type="text" name="nombre" placeholder="Escribe tu nombre" maxlength="30">
+
+            <br><br>
+
+            <label><b>Apellidos:</b></label>
+            <br>
+            <input type="text" name="apellidos" placeholder="Escribe tus apellidos" maxlength="30">
+
+            <br><br>
+
+            <label><b>Email:</b></label>
+            <br>
+            <input type="text" name="email" placeholder="correo@empresa.com" required>
+
+            <br><br>
+
+            <label><b>Asunto</b></label>
+            <br>
+            <select multiple name="asunto">
+                <option value="0">Pedir presupuesto web</option>
+                <option value="1">Solicitar cita previa</option>
+                <option value="2">Otros</option>
+            </select>
+
+            <br><br>
+
+            <label><b>¿Cómo nos ha conocido?</b></label>
+            <br><br>
+            <input name="conocido" type="checkbox" value="amigo">
+            <label>Un amigo</label>
+            <input name="conocido" type="checkbox" value="google">
+            <label>Googleando</label>
+            <input name="conocido" type="checkbox" value="buzon">
+            <label>Buzoneo</label>
+            <input name="conocido" type="checkbox" value="otros">
+            <label>Otros</label>
+
+            <br><br>
+
+            <label><b>Escribe tu mensaje</b></label>
+            <br>
+            <textarea cols="30" rows="4" name="mensaje" maxlength="300"></textarea>
+
+            <br><br>
+
+            <input type="checkbox" name="aceptar aviso legal" value="true" required>
+            <label>He leído y acepto el aviso legal y la política de privadidad. </label>
+
+            <br><br>
+            <input type="submit">
+        </form>
+    </fieldset>
+</body>
+</html>

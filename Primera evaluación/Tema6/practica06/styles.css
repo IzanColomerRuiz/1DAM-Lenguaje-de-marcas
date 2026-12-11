@@ -1,0 +1,97 @@
+/* styles.css */
+
+/* ===== Variables y base (rem) ===== */
+:root {
+    --bg: #0f1116;
+    --surface: #171b24;
+    --text: #e9edf3;
+    --muted: #9aa3b2;
+    --primary: #7aa2ff;
+    --accent: #ff8bd1;
+    --border: rgba(255, 255, 255, 0.12);
+}
+
+body{
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+}
+
+header{
+    background-color: var(--surface);
+    padding: 1em;
+}
+
+header h1{
+    margin: 0 0 0.5em 0;
+}
+
+header nav{
+    display: flex;
+    gap: 1em;
+}
+
+a{
+    color: var(--text);
+    text-decoration: none;
+}
+
+.tag{
+    padding: 0.4em;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 1em;
+    font-size: smaller;
+}
+
+.btn{
+    display: block;
+    width: 200px;
+    background-color: var(--primary);
+    padding: 1em;
+    color: black;
+    font-weight: bold;
+    border-radius: 0.7em;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    color: var(--text);
+    opacity: 0.8;
+    box-shadow: 10px 10px 5px var(--surface);
+    transition: 0.3s;
+}
+
+.media-frame{
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 1em;
+    padding: 0.5em;
+    margin-bottom: 0.5em;
+}
+
+video, audio{
+    width: 100%;
+    border-radius: 0.7em;
+}
+
+#datos-rapidos{
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 1em;
+    padding: 0 1em 1em 1em;
+}
+
+li{
+    margin-bottom: 0.4em;
+}
+
+footer{
+    background-color: var(--surface);
+    margin-top: 1em;
+    padding: 0.7em 0;
+}
+
+footer p{
+    text-align: center;
+}

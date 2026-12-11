@@ -1,0 +1,272 @@
+/* ============ Base, variables y resets ============ */
+:root {
+    --bg: #0f1116;
+    --surface: #171b24;
+    --surface-2: #121620;
+    --text: #e9edf3;
+    --muted: #9aa3b2;
+    --primary: #ffd34e;
+    --accent: #7aa2ff;
+    --border: rgba(255, 255, 255, .12);
+    --shadow: 0 6px 20px rgba(0, 0, 0, .30);
+    --shadow-lg: 0 12px 32px rgba(0, 0, 0, .40);
+
+    /* sistema de espaciado */
+    --s-1: .25rem;
+    --s-2: .5rem;
+    --s-3: .75rem;
+    --s-4: 1rem;
+    --s-5: 1.25rem;
+    --s-6: 1.5rem;
+}
+
+html {
+    font-size: 16px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.6;
+    font-size: 1rem;
+    background-color: var(--bg);
+    color: var(--text);
+}
+
+.site-header{
+    padding: 0.1em 0 1em 1em;
+    background-color: var(--surface);
+    border-bottom: 1px solid var(--border);
+}
+
+.main-nav{
+    display: flex;
+    gap: 10px;
+}
+
+.nav-item{
+    display: flex;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.nav-item:hover{
+    text-decoration: underline;
+}
+
+main{
+    margin: 0 25% 0 25%;
+}
+
+.intro-aside{
+    display: flex;
+    gap: 10px;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 1em;
+    padding: 1em;
+}
+
+.img-left{
+    order: 1;
+    border: 1px solid cornflowerblue;
+}
+
+.intro-aside p{
+    order: 2;
+}
+
+.img-right{
+    order: 3;
+    border: 1px solid yellow;
+}
+
+#capitulos, #personajes, #lugares{
+    display: flex;
+    margin: 10px 0 10px 0;
+    /*border: 1px solid white*/
+}
+
+#t-cap, #t-per, #t-lug{
+    width: 30%;
+}
+
+.grid{
+    display: flex;
+    gap: 10px;
+}
+
+.card{
+    overflow: hidden;
+    background-color: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    width: 220px;
+    transition: 0.25s;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    background-color: var(--surface);
+    transition: 0.25s;
+}
+
+.card:hover .thumb{
+    background-color: var(--surface-2);
+}
+
+.thumb{
+    width: 100%;
+    height: 100px;
+    background-color: var(--surface);
+}
+
+.card h3, .desc, .chip, .btn{
+    margin-left: 10px;
+    font-size: 0.8em;
+}
+
+.desc{
+    color: var(--muted);
+}
+
+.chip{
+    display: block;
+    width: auto;
+    padding-left: 10px;
+    margin-right: 10px;
+    background-color: var(--surface);
+    border-radius: 1em;
+}
+
+.chip[data-type="capitulo"]{
+    border: 1px solid var(--primary);
+}
+
+.chip[data-type="personaje"]{
+    border: 1px solid var(--accent);
+}
+
+.chip[data-type="lugar"]{
+    border: 1px solid hotpink;
+}
+
+.btn{
+    display: inline-block;
+    width: 100px;
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid var(--border);
+    border-radius: 1em;
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+    background: linear-gradient(to right, var(--primary), var(--accent));
+}
+
+.btn:hover{
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+}
+
+table{
+    width: 100%;
+}
+
+table th:first-child{
+    width: 50%;
+}
+
+table tr:first-child{
+    text-align: left;
+    background-color: rgb(248, 224, 0, 0.1);
+    border-bottom: 1px solid var(--primary);
+}
+
+tr{
+    border-bottom: 1px solid var(--border);
+    transition: 0.25s;
+}
+
+tr:nth-child(odd){
+    background-color: var(--surface);
+}
+
+tr:hover{
+    transform: translateX(10px);
+    transition: 0.25s;
+}
+
+td{
+    border-bottom: 1px solid var(--border);
+}
+
+video{
+    width: 100%;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 1em;
+    padding: 10px;
+}
+
+#contacto{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+    width: 100%;
+}
+
+#contacto h2{
+    width: 100%;
+}
+
+#formulario, #mapa{
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 0.5em;
+    width: 49%;
+    padding: 1em;
+}
+
+#formulario fieldset{
+    border: 1px solid var(--border);
+    border-radius: 0.5em;
+}
+
+legend{
+    background-color: transparent;
+    border: 1px solid var(--border);
+    border-radius: 1em;
+    padding: 0.3em;
+}
+
+label{
+    display: block;
+}
+
+input, select, textarea{
+    width: 100%;
+    background-color: transparent;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding-left: 1em;
+    color: var(--text);
+    min-height: 2em;
+}
+
+iframe{
+    width: 100%;
+}
+
+.site-footer{
+    text-align: center;
+    background-color: var(--surface);
+    border-top: 1px solid var(--border);
+    margin-top: 1em;
+    padding: 1em 0;
+}

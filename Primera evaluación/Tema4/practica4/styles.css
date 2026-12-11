@@ -1,0 +1,227 @@
+/* styles.css */
+
+/* ===== Variables y base ===== */
+:root {
+    --bg: #0e0f14;
+    --surface: #161925;
+    --surface-2: #121624;
+    --text: #e8ecf3;
+    --muted: #9aa3b2;
+    --primary: #8dd3ff;
+    --accent: #a1ffb8;
+    --border: rgba(255, 255, 255, 0.1);
+    --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    --shadow-lg: 0 14px 36px rgba(0, 0, 0, 0.45);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.55;
+    color: var(--text);
+    background:
+        radial-gradient(900px 600px at 10% -10%, #141827 0%, transparent 60%),
+        radial-gradient(900px 600px at 110% 10%, #0f1422 0%, transparent 60%),
+        var(--bg);
+}
+
+/* MI CSS AQUÍ */
+
+.site-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--surface);
+    padding: 1rem 1.25rem;
+}
+
+.site-header a{
+    text-decoration: none;
+    color: var(--text);
+}
+
+.brand{
+    font-weight: bold;
+}
+
+.site-nav{
+    display: flex;
+    gap: 1.5rem;
+}
+
+.search input{
+    background-color: transparent;
+    padding: 0.5rem 0.6rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    color: white;
+}
+
+.search input:focus{
+    border: 1px solid white;
+    opacity: 0.5;
+}
+
+.hero{
+    text-align: center;
+    padding: 1.5rem 0;
+}
+
+.layout{
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 1rem;
+}
+
+.clases{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    padding: 0.7rem;
+    gap: 0.7rem;
+}
+
+.clase {
+    flex: 1 1 300px;
+    border: 1px solid var(--border);
+    max-width: 400px;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.clase:hover {
+    flex: 1 1 300px;
+    border: 1px solid var(--accent);
+    max-width: 400px;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.thumb{
+    height: 140px;
+    background-color: var(--surface);
+}
+
+.clase h3{
+    padding-left: 1rem;
+}
+
+.badges{
+    display: flex;
+    justify-content: left;
+    list-style: none;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    padding: 0 1rem ;
+}
+
+.badge{
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    padding: 0.25rem 0.8rem;
+    border-radius: 100rem;
+}
+
+.badge[data-intensidad="suave"]{
+    border: 1px solid #7DDB58;
+}
+
+.badge[data-intensidad="media"]{
+    border: 1px solid #F7DD25;
+}
+
+.badge[data-intensidad="alta"]{
+    border: 1px solid #F73625;
+}
+
+.horario{
+    padding-left: 1rem;
+    color: var(--muted);
+}
+
+.horario:hover{
+    padding-left: 1rem;
+    color: var(--text);
+}
+
+.btn{
+    display: inline-block;
+    border: 1px solid;
+    border-radius: 0.5rem;
+    padding: 0.5rem 0.8rem;
+    margin: 0 1rem 1rem 1rem;
+    background: linear-gradient(to right,var(--primary), var(--accent));
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.btn:hover{
+    display: inline-block;
+    border: 1px solid;
+    border-radius: 0.5rem;
+    padding: 0.5rem 0.8rem;
+    margin: 0 1rem 1rem 1rem;
+    background: linear-gradient(to right,var(--primary), var(--accent));
+    opacity: 0.4;
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.btn:active{
+    display: inline-block;
+    border: 1px solid var(--accent);
+    border-radius: 0.5rem;
+    padding: 0.5rem 0.8rem;
+    margin: 0 1rem 1rem 1rem;
+    background: transparent;
+    opacity: 1;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.aside-info{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--surface);
+    margin: 0.7rem 0.7rem 0.7rem 0;
+    border: 1px solid var(--border);
+    border-radius: 0.9rem;
+    overflow: hidden;
+    height: fit-content;
+}
+
+.aside-info h2{
+    padding-left: 1rem;
+}
+
+.boletin{
+    padding-left: 1rem;
+}
+
+.boletin input{
+    background-color: transparent;
+    padding: 0.5rem 0.6rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    color: white;
+    margin-bottom: 0.5rem;
+}
+
+.boletin .btn{
+    margin-bottom: 2rem;
+}
+
+.site-footer{
+    text-align: center;
+    border-top: 1px solid var(--border);
+    padding: 2rem 0 1rem 0;
+    color: var(--muted);
+}

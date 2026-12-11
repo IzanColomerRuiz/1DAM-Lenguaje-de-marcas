@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tienda Online — Catálogo</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Tienda Nebula</h1>
+        <nav aria-label="Navegación principal">
+            <a href="#catalogo" class="nav-item">Catálogo</a>
+            <a href="#multimedia" class="nav-item">Multimedia</a>
+            <a href="#contacto" class="nav-item">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="catalogo" aria-labelledby="t-cat">
+            <h2 id="t-cat">Productos destacados</h2>
+
+            <div class="grid">
+                <article class="card">
+                    <div class="thumb" aria-hidden="true"><img src="media/auriculares.jpg" alt=""></div>
+                    <h3>Auriculares Pulse</h3>
+                    <p class="price">49,90 €</p>
+                    <span class="chip" data-discount="10">-10%</span>
+                    <a class="btn" href="#">Comprar</a>
+                </article>
+
+                <article class="card">
+                    <div class="thumb" aria-hidden="true"><img src="media/teclado.jpg" alt=""></div>
+                    <h3>Teclado Slim</h3>
+                    <p class="price">39,00 €</p>
+                    <span class="chip" data-discount="20">-20%</span>
+                    <a class="btn" href="#">Comprar</a>
+                </article>
+
+                <article class="card">
+                    <div class="thumb" aria-hidden="true"></div>
+                    <h3>Ratón Pro</h3>
+                    <p class="price">29,95 €</p>
+                    <span class="chip" data-discount="30">-30%</span>
+                    <a class="btn" href="#">Comprar</a>
+                </article>
+
+                <article class="card">
+                    <div class="thumb" aria-hidden="true"></div>
+                    <h3>Altavoz Mini</h3>
+                    <p class="price">24,50 €</p>
+                    <span class="chip" data-discount="15">-15%</span>
+                    <a class="btn" href="#">Comprar</a>
+                </article>
+
+                <article class="card">
+                    <div class="thumb" aria-hidden="true"></div>
+                    <h3>Webcam HD</h3>
+                    <p class="price">45,00 €</p>
+                    <span class="chip" data-discount="25">-25%</span>
+                    <a class="btn" href="#">Comprar</a>
+                </article>
+
+                <article class="card">
+                    <div class="thumb" aria-hidden="true"></div>
+                    <h3>Micro Podcast</h3>
+                    <p class="price">69,00 €</p>
+                    <span class="chip" data-discount="35">-35%</span>
+                    <a class="btn" href="#">Comprar</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="multimedia" aria-labelledby="t-media">
+            <h2 id="t-media">Multimedia</h2>
+            <article class="media">
+                <div class="media-frame">
+                    <video controls src="media/teaser.mp4" poster="media/poster.jpg">
+                        Tu navegador no soporta el elemento video.
+                    </video>
+                </div>
+                <div class="media-frame">
+                    <audio controls src="media/bienvenida.mp3">
+                        Tu navegador no soporta el elemento audio.
+                    </audio>
+                </div>
+            </article>
+        </section>
+
+        <aside id="promo" aria-labelledby="t-promo">
+            <h2 id="t-promo">Promoción especial</h2>
+            <!-- FLOATS requeridos -->
+            <img class="promo-left" src="media/promo-left.jpg" alt="Promo izquierda">
+            <img class="promo-right" src="media/promo-right.jpg" alt="Promo derecha">
+            <p>
+                Envío en 24/48 h y devoluciones sencillas. Aprovecha descuentos de temporada.
+                Descubre packs y accesorios combinados.
+            </p>
+            <div class="clearfix"></div>
+        </aside>
+
+        <section id="contacto" class="form-grid">
+            <h2>Contacto y tienda</h2>
+
+            <form class="formulario" action="#">
+                <label for="nombre">Nombre</label>
+                <input type="text" name="nombre">
+
+                <label for="email">Email</label>
+                <input type="text">
+
+                <label for="asunto">Asunto</label>
+                <select id="asunto" name="asunto">
+                    <option disabled selected>-- Selecciona --</option>
+                    <option>Queja</option>
+                    <option>Recomendación</option>
+                    <option>Problema</option>
+                    <option>Otro</option>
+                </select>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea rows="10"></textarea>
+
+                <label for="politica">Acepto la política de privacidad</label>
+                <input class="politica" type="checkbox" name="politica">
+
+                <input class="btn" type="submit">
+            </form>
+
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d98646.97135815423!2d-0.4439116632694048!3d39.40788882466532!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd604f4cf0efb06f%3A0xb4a351011f7f1d39!2sValencia!5e0!3m2!1ses!2ses!4v1795027562922!5m2!1ses!2ses" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Tienda Nebula — Aviso legal · Privacidad</p>
+    </footer>
+</body>
+
+</html>

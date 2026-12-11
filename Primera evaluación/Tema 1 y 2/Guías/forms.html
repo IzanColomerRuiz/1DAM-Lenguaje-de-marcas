@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <h1>Forms</h1>
+    <form method="post" action="#" enctype="multipart/form-data">
+
+        <!-- Input tipo texto !-->
+        <fieldset>
+            <legend>Datos personales</legend>
+            <label for="nombre">Nombre</label>
+            <input type="text" name="nombre" placeholder="Escribe tu nombre">
+            <br><br>
+            <label for="apellidos">Apellidos</label>
+            <input type="text" name="apellidos" placeholder="Escribe tus apellidos">
+        </fieldset>
+
+        <br><br>
+
+        <!-- Input tipo radio (Uniselección) !-->
+        <h3>Selecciona colores favoritos</h3>
+        <label for="colores">Rojo</label>
+        <input type="checkbox" name="colores[]" value="rojo">
+        <label for="colores">Verde</label>
+        <input type="checkbox" name="colores[]" value="verde">
+        <label for="colores">Azul</label>
+        <input type="checkbox" name="colores[]" value="azul">
+
+
+        <!-- Input tipo checkbox (Multiselección) !-->
+        <label for="registrar">Aceptar registro</label>
+        <input type="checkbox" name="registrar" >
+        <br><br>
+        <label for="registrar">Aceptar publicidad</label>
+        <input type="checkbox" name="registrar" checked>
+
+        <br><br>
+
+        <br><br>
+        <h3>Selecciona color favorito</h3>
+        <label for="color">Rojo</label>
+        <input type="radio" name="color" value="rojo">
+        <label for="colores">Verde</label>
+        <input type="radio" name="color" value="verde">
+        <label for="colores">Azul</label>
+        <input type="radio" name="color" value="azul">
+        <br><br>
+        <label for="dni_anverso">DNI anverso</label>
+        <input type="file" name="dni_anverso" placeholder="Subir fichero">
+        <label for="dni_reverso">DNI reverso</label>
+        <input type="file" name="dni_reverso" placeholder="Subir fichero">
+        <br><br>
+        <label for="edad">Edad</label>
+        <input type="text" name="edad" value="18" readonly>
+        <br><br>
+        <label for="edad">Edad</label>
+        <input type="text" name="edad" value="18" disabled>
+        <br><br>
+        <label for="password">Contraseña</label>
+        <input type="password" name="password">
+        <br><br>
+        <label for="date">Fecha</label>
+        <input type="date" name="date">
+        <br><br>
+        <label for="number">Número</label>
+        <input type="number" name="number" min="1" max="10">
+        <br><br>
+        <label for="equipo">Equipo</label>
+        <select name="equipo">
+            <option value="">Selecciona un equipo...</option>
+            <option value="0">Valencia</option>
+            <option value="1">Barcelona</option>
+            <option value="2">Madrid</option>
+        </select>
+        <br><br>
+        <label for="equipos">Equipos</label>
+        <select multiple name="equipos[]">
+            <option value="">Selecciona un equipo...</option>
+            <option value="0">Valencia</option>
+            <option value="1">Barcelona</option>
+            <option value="2">Madrid</option>
+        </select>
+        <br><br>
+        <label for="ingredientes">Ingredientes</label>
+        <select name="ingredientes">
+            <option value="">Selecciona ingredientes...</option>
+            <optgroup label="Pescadería">
+                <option value="0">Trucha</option>
+                <option value="1">Salmón</option>
+                <option value="2">Dorada</option>
+            </optgroup>
+            <optgroup label="Horno">
+                <option value="3">Pan</option>
+                <option value="4">Brioche</option>
+                <option value="5">Ensaimada</option>
+            </optgroup>
+        </select>
+        <br><br>
+        <label for="comentarios">Comentarios</label>
+        <br>
+        <textarea name="comentarios" rows="10" cols="20"></textarea>
+        <br><br>
+        <input type="button" value="Enviar">
+        <input type="submit" value="Enivar">
+        <input type="reset" value="Reset form">
+    </form>
+</body>
+</html>

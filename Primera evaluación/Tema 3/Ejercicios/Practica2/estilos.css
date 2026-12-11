@@ -1,0 +1,50 @@
+h1{
+    font-size: 50px;
+    color: orange;
+    line-height: 30px;
+}
+
+h2{
+    font-size: 30px;
+    color: darkorange;
+    line-height: 30px;
+}
+
+p{
+    line-height: 20px;
+    color: #555555;
+}
+
+a{
+    text-decoration: none;
+    color: red;
+}
+
+li{
+    font-size: 20px;
+    list-style: lower-roman;
+}
+
+.destacado{
+    background-color: #FFFF0031;
+    width: 15%;
+}
+
+.nota{
+    font-style: italic;
+    opacity: 0.6;
+}
+
+.caps{
+    text-transform: uppercase;
+}
+
+#cabecera{
+    letter-spacing: 1px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#pie{
+    font-size: 14px;
+    opacity: 0.8;
+}

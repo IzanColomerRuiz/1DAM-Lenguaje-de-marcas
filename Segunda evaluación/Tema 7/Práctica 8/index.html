@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Mini-proyecto 3: Galería de imágenes</title>
+</head>
+
+<body>
+    <div class="gallery-container">
+        <h1>Galería de imágenes</h1>
+        <p class="gallery-description">
+            Haz clic en cualquiera de las miniaturas para ver la imagen en grande.
+            La imagen seleccionada se mostrará arriba con su descripción.
+        </p>
+
+        <!-- IMAGEN PRINCIPAL -->
+        <div class="main-image-wrapper">
+            <img id="main-image" class="main-image" src="https://picsum.photos/id/1015/800/450"
+                alt="Imagen principal: Montaña y lago" />
+        </div>
+        <p id="main-caption" class="caption">
+            Montaña y lago al amanecer.
+        </p>
+
+        <!-- MINIATURAS -->
+        <div class="thumbs-container">
+            <p class="thumbs-title">Miniaturas</p>
+            <div class="thumbs">
+                <!-- Miniatura 1 -->
+                <img class="thumb active" src="https://picsum.photos/id/1015/200/120"
+                    data-full="https://picsum.photos/id/1015/800/450" data-title="Montaña y lago al amanecer."
+                    alt="Miniatura 1: Montaña y lago" />
+
+                <!-- Miniatura 2 -->
+                <img class="thumb" src="https://picsum.photos/id/1025/200/120"
+                    data-full="https://picsum.photos/id/1025/800/450" data-title="Perro mirando a cámara."
+                    alt="Miniatura 2: Perro" />
+
+                <!-- Miniatura 3 -->
+                <img class="thumb" src="https://picsum.photos/id/1035/200/120"
+                    data-full="https://picsum.photos/id/1035/800/450" data-title="Bosque con niebla."
+                    alt="Miniatura 3: Bosque" />
+
+                <!-- Miniatura 4 -->
+                <img class="thumb" src="https://picsum.photos/id/1043/200/120"
+                    data-full="https://picsum.photos/id/1043/800/450" data-title="Carretera en el desierto."
+                    alt="Miniatura 4: Carretera" />
+
+                <!-- Miniatura 5 -->
+                <img class="thumb" src="https://picsum.photos/id/1069/200/120"
+                    data-full="https://picsum.photos/id/1069/800/450" data-title="Edificios de ciudad al atardecer."
+                    alt="Miniatura 5: Ciudad" />
+            </div>
+        </div>
+
+        <p class="footer-note">
+            Mini-proyecto 3 – Introducción a JavaScript y manipulación del DOM.
+        </p>
+    </div>
+</body>
+
+</html>

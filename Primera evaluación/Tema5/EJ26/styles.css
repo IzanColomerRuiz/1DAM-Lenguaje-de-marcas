@@ -1,0 +1,29 @@
+body{
+    width: 100%;
+    max-width: 60em;
+    padding: 0 25%;
+}
+
+h1{
+    text-align: center;
+}
+
+.estrecho{
+    width: 16em;
+    float: left;
+}
+
+.ancho{
+    width: 44em;
+    float: left;
+}
+
+.separado{
+    list-style: none;
+    padding: 0;
+}
+
+.separado li{
+    max-width: 33%;
+    float: left;
+}

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Los Simpson — Universo en Cards (Examen)</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <h1>Los Simpson — Universo</h1>
+        <nav class="main-nav" aria-label="Navegación principal">
+            <a href="#capitulos" class="nav-item">Capítulos</a>
+            <a href="#personajes" class="nav-item">Personajes</a>
+            <a href="#lugares" class="nav-item">Lugares</a>
+            <a href="#tabla" class="nav-item">Tabla</a>
+            <a href="#multimedia" class="nav-item">Multimedia</a>
+            <a href="#contacto" class="nav-item">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio" aria-labelledby="t-inicio">
+            <h2 id="t-inicio">Bienvenido a Springfield</h2>
+            <aside class="intro-aside">
+                <!-- Flexbox requerido: usa 'order' para intercalar el texto entre las dos imágenes -->
+                <img class="img-left" src="media/intro-left.jpg" alt="Homer comiendo donut">
+                <img class="img-right" src="media/intro-right.jpg" alt="Marge con Maggie">
+                <p>
+                    Explora episodios memorables, personajes icónicos y lugares de Springfield.
+                    Esta página recopila lo esencial para nuevos fans de Los Simpson.
+                </p>
+            </aside>
+        </section>
+
+        <!-- 1) CAPÍTULOS (cards) -->
+        <section id="capitulos" aria-labelledby="t-cap">
+            <h2 id="t-cap">Capítulos relevantes</h2>
+            <div class="grid">
+                <article class="card">
+                    <div class="thumb" aria-hidden="true"></div>
+                    <h3>Marge vs. el Monorraíl</h3>
+                    <p class="desc">Temporada 4 · Episodio 12</p>
+                    <span class="chip" data-type="capitulo">Capítulo</span>
+                    <a class="btn" href="#" aria-label="Ver más sobre Marge vs. el Monorraíl">Ver más</a>
+                </article>
+
+                <article class="card">
+                    <div class="thumb"></div>
+                    <h3>Rasca y Pica: La Película</h3>
+                    <p class="desc">Temporada 4 · Episodio 6</p>
+                    <span class="chip" data-type="capitulo">Capítulo</span>
+                    <a class="btn" href="#">Ver más</a>
+                </article>
+
+                <article class="card">
+                    <div class="thumb"></div>
+                    <h3>Homero aquí, Homero allá</h3>
+                    <p class="desc">Temporada 8 · Episodio 2</p>
+                    <span class="chip" data-type="capitulo">Capítulo</span>
+                    <a class="btn" href="#">Ver más</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- 2) PERSONAJES (cards) -->
+        <section id="personajes" aria-labelledby="t-per">
+            <h2 id="t-per">Personajes</h2>
+            <div class="grid">
+                <article class="card">
+                    <div class="thumb"></div>
+                    <h3>Homero Simpson</h3>
+                    <p class="desc">Padre de familia, fan de los donuts.</p>
+                    <span class="chip" data-type="personaje">Personaje</span>
+                    <a class="btn" href="#">Ficha</a>
+                </article>
+
+                <article class="card">
+                    <div class="thumb"></div>
+                    <h3>Lisa Simpson</h3>
+                    <p class="desc">Saxofonista, brillante y comprometida.</p>
+                    <span class="chip" data-type="personaje">Personaje</span>
+                    <a class="btn" href="#">Ficha</a>
+                </article>
+
+                <article class="card">
+                    <div class="thumb"></div>
+                    <h3>Sr. Burns</h3>
+                    <p class="desc">Magnate de la central nuclear.</p>
+                    <span class="chip" data-type="personaje">Personaje</span>
+                    <a class="btn" href="#">Ficha</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- 3) LUGARES (cards) -->
+        <section id="lugares" aria-labelledby="t-lug">
+            <h2 id="t-lug">Lugares</h2>
+            <div class="grid">
+                <article class="card">
+                    <div class="thumb"></div>
+                    <h3>La Taberna de Moe</h3>
+                    <p class="desc">El bar más famoso de Springfield.</p>
+                    <span class="chip" data-type="lugar">Lugar</span>
+                    <a class="btn" href="#">Ver</a>
+                </article>
+
+                <article class="card">
+                    <div class="thumb"></div>
+                    <h3>La Central Nuclear</h3>
+                    <p class="desc">Trabajo de Homero… ejem.</p>
+                    <span class="chip" data-type="lugar">Lugar</span>
+                    <a class="btn" href="#">Ver</a>
+                </article>
+
+                <article class="card">
+                    <div class="thumb"></div>
+                    <h3>Kwik-E-Mart</h3>
+                    <p class="desc">El ultramarinos de Apu.</p>
+                    <span class="chip" data-type="lugar">Lugar</span>
+                    <a class="btn" href="#">Ver</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- 4) TABLA (requerida) -->
+        <section id="tabla">
+            <h2>Tabla - Episodios (ejemplo)</h2>
+            <table>
+                <tr>
+                    <th>Título</th>
+                    <th>Temporada</th>
+                    <th>Episodio</th>
+                    <th>Año</th>
+                </tr>
+                <tr>
+                    <td>Marge vs. el Monorraíl</td>
+                    <td>4</td>
+                    <td>12</td>
+                    <td>1993</td>
+                </tr>
+                <tr>
+                    <td>Rasca y Pica: La película</td>
+                    <td>6</td>
+                    <td>12</td>
+                    <td>1992</td>
+                </tr>
+                <tr>
+                    <td>Homero aquí, Homero allá</td>
+                    <td>8</td>
+                    <td>2</td>
+                    <td>1996</td>
+                </tr>
+                <tr>
+                    <td>¿Quién mató al Sr. Burns? (Parte 1)</td>
+                    <td>8</td>
+                    <td>25</td>
+                    <td>1995</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- 5) MULTIMEDIA -->
+        <section id="multimedia">
+            <h2>Multimedia</h2>
+            <video src="" controls></video>
+        </section>
+
+        <!-- 6) CONTACTO — formulario + mapa (fieldset + iframe Springfield) -->
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <div id="formulario">
+                <fieldset>
+                    <legend>Contacto con la tienda de Springfield</legend>
+                    <form action="#">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre">
+
+                        <label for="correo">Email</label>
+                        <input type="email" id="correo">
+
+                        <label for="asunto">Asunto</label>
+                        <select name="asunto" id="asunto">
+                            <option value="1" disabled selected>-- Selecciona --</option>
+                        </select>
+
+                        <label for="mensaje">Mensaje</label>
+                        <textarea name="mensaje" id="mensaje" rows="5"></textarea>
+
+                        <label for="privacidad">Acepto la política de privacidad</label>
+                        <input type="checkbox" id="privacidad">
+
+                        <input class="btn" type="submit">
+
+                    </form>
+                </fieldset>
+            </div>
+            <div id="mapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3080.4330022504137!2d-0.4730323238733077!3d39.459545613339856!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd6050412e0df053%3A0x11f0149d167eaef7!2sIES%20Salvador%20Gadea!5e0!3m2!1ses!2ses!4v1795178415050!5m2!1ses!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2025 Examen — Asignatura Lenguaje de Marcas</p>
+    </footer>
+</body>
+
+</html>
