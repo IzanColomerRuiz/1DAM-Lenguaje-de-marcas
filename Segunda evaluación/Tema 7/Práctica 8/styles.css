@@ -53,10 +53,42 @@ h1 {
     height: auto;
 }
 
+.main-image.transition{
+    opacity: 0;
+    transition: 1s;
+}
+
 .caption {
     margin-top: 8px;
     font-size: 0.95rem;
     font-weight: 500;
+}
+
+/* ==============================
+           BOTONES
+        =============================== */
+
+#image-controller-btns{
+    display: flex;
+    justify-content: space-around;
+}
+
+#previous-btn, #next-btn{
+    opacity: 0.7;
+    padding: 1em 1.5em;
+    border: 2px solid grey;
+    border-radius: 1em;
+    font-weight: bold;
+}
+
+#previous-btn:hover, #next-btn:hover{
+    cursor: pointer;
+    opacity: 1;
+    border: 2px solid #007BFF;
+}
+
+#previous-btn:active, #next-btn:active{
+    opacity: 0.7;
 }
 
 /* ==============================
