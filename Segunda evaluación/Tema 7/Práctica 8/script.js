@@ -7,6 +7,8 @@ const mainImage = document.getElementById("main-image");
 const mainCaption = document.getElementById("main-caption");
 const thumbs = document.querySelectorAll(".thumb");
 const controlButtons = document.getElementById("image-controller-btns");
+const imageCounter = document.getElementById("image-counter");
+imageCounter.textContent = `Image ${Array.from(thumbs).indexOf(Array.from(thumbs).find((active) => active.classList.contains("active")))+1} of ${thumbs.length}`;
 
 // Recorremos todas las miniaturas y les añadimos un listener
 thumbs.forEach((thumb) => {
@@ -17,6 +19,7 @@ thumbs.forEach((thumb) => {
 });
 
 function selectImage(thumb){
+    let counter = 1;
     thumbs.forEach((thumb) =>{
         thumb.classList.remove("active")
     });
@@ -24,7 +27,7 @@ function selectImage(thumb){
     mainImage.src=thumb.dataset.full;
     mainImage.alt=thumb.alt;
     mainCaption.textContent=thumb.dataset.title;
-
+    imageCounter.textContent=`Image ${String(Array.from(thumbs).indexOf(thumb)+1)} of ${thumbs.length}`;
 }
 
 controlButtons.addEventListener("click", (event) => {
