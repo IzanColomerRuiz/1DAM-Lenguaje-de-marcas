@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mini-proyecto: Lista de tareas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Lista de tareas</h1>
+
+        <!-- FORMULARIO PARA AÑADIR TAREAS -->
+        <form id="todo-form">
+            <input type="text" id="todo-input" placeholder="Escribe una nueva tarea..." autocomplete="off" />
+            <button type="submit" id="todo-add-btn">Añadir</button>
+        </form>
+
+        <!-- LISTA DE TAREAS -->
+        <ul id="task-list">
+            <!-- Aquí se pintan las tareas desde JavaScript -->
+        </ul>
+
+        <!-- INFO INFERIOR -->
+        <div class="footer-info">
+            <span id="task-counter">0 tareas</span>
+            <button class="clear-btn" id="clear-tasks-btn">Borrar todo</button>
+        </div>
+    </div>
+
+    <script type="text/javascript" src="script.js"></script>
+</body>
+
+</html>
