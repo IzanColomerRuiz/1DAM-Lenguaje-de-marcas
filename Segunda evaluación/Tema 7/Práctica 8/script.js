@@ -20,14 +20,19 @@ thumbs.forEach((thumb) => {
 
 function selectImage(thumb){
     let counter = 1;
-    thumbs.forEach((thumb) =>{
-        thumb.classList.remove("active")
-    });
-    thumb.classList.add("active");
-    mainImage.src=thumb.dataset.full;
-    mainImage.alt=thumb.alt;
-    mainCaption.textContent=thumb.dataset.title;
-    imageCounter.textContent=`Image ${String(Array.from(thumbs).indexOf(thumb)+1)} of ${thumbs.length}`;
+    mainImage.classList.add("fading");
+    setTimeout(() => {
+        thumbs.forEach((thumb) =>{
+            thumb.classList.remove("active")
+        });
+        thumb.classList.add("active");
+        mainImage.src=thumb.dataset.full;
+        mainImage.alt=thumb.alt;
+        mainCaption.textContent=thumb.dataset.title;
+        imageCounter.textContent=`Image ${String(Array.from(thumbs).indexOf(thumb)+1)} of ${thumbs.length}`;
+        mainImage.classList.remove("fading");
+    }, 250)
+
 }
 
 controlButtons.addEventListener("click", (event) => {

@@ -151,3 +151,11 @@ h1 {
         height: 55px;
     }
 }
+
+#main-image {
+    transition: opacity 0.25s ease;
+}
+
+#main-image.fading {
+    opacity: 0;
+}
