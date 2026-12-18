@@ -8,7 +8,7 @@ const mainCaption = document.getElementById("main-caption");
 const thumbs = document.querySelectorAll(".thumb");
 const controlButtons = document.getElementById("image-controller-btns");
 const imageCounter = document.getElementById("image-counter");
-imageCounter.textContent = `Image ${Array.from(thumbs).indexOf(Array.from(thumbs).find((active) => active.classList.contains("active")))+1} of ${thumbs.length}`;
+imageCounter.textContent = `Image ${Array.from(thumbs).findIndex((active) => active.classList.contains("active"))+1} of ${thumbs.length}`;
 
 // Recorremos todas las miniaturas y les añadimos un listener
 thumbs.forEach((thumb) => {
@@ -49,23 +49,11 @@ controlButtons.addEventListener("click", (event) => {
 });
 
 function nextImage(){
-    for (let counter = 0; counter < thumbs.length; counter++) {
-        console.log(counter)
-        if (thumbs[counter].classList.contains("active")){
-            if (counter>=thumbs.length-1) counter=-1;
-            selectImage(thumbs[counter+1]);
-            return;
-        }
-    }
+    const nextImage = thumbs[(Array.from(thumbs).findIndex((thumb) => thumb.classList.contains("active"))+1) % thumbs.length];
+    selectImage(nextImage)
 }
 
 function previousImage(){
-    for (let counter = 0; counter < thumbs.length; counter++) {
-        console.log(counter)
-        if (thumbs[counter].classList.contains("active")){
-            if (counter===0) counter=thumbs.length;
-            selectImage(thumbs[counter-1])
-            return;
-        }
-    }
+    const prevImage = thumbs[(Array.from(thumbs).findIndex((thumb) => thumb.classList.contains("active"))-1) % thumbs.length];
+    selectImage(prevImage)
 }
