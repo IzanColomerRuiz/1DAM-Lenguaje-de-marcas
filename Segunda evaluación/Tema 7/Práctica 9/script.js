@@ -11,6 +11,31 @@ const resultEl = document.getElementById("result");
 const numberButtons = document.querySelectorAll("[data-number]");
 const operatorButtons = document.querySelectorAll("[data-operator]");
 const actionButtons = document.querySelectorAll("[data-action]");
+let history = new Array(5);
+
+document.addEventListener('keydown', (event) => {
+    if ((event.key!==" ") && !isNaN(event.key)) {
+        appendNumber(event.key);
+        updateDisplay();
+    }
+
+    if(isOperator(event.key)){
+        appendOperator(event.key)
+        updateDisplay();
+    }
+
+    if (event.key==="Enter"){
+        calculate();
+    }
+
+    if (event.key==="c"){
+        clearAll();
+    }
+
+    if (event.key==="Backspace"){
+        backspace();
+    }
+})
 
 // ==========================
 //   UTILIDADES
@@ -30,9 +55,15 @@ function lastChar() {
 
 // Devuelve el "trozo" del último número escrito (desde el último operador)
 function getCurrentNumberChunk() {
+    const listaDeLetras = Array.from(expression);
+    const indiceUltimoOperador = listaDeLetras.findLastIndex((letra) => isOperator(letra));
+    let rightOperand = expression.substring(expression.length, indiceUltimoOperador+1);
+    if (rightOperand==="") rightOperand = expression;
     // Buscamos el último operador y nos quedamos con lo que haya a la derecha
 
     // si idx=-1 devuelve todo
+
+    return rightOperand;
 }
 
 // ==========================
@@ -49,7 +80,7 @@ function backspace() {
     if (expression==="") {
         result=0;
     } else {
-        expression = result;
+        result = expression;
     }
     updateDisplay();
 }
@@ -63,6 +94,9 @@ function appendNumber(n) {
         result=expression;
         return;
     }
+
+    if (getCurrentNumberChunk().includes(".") && lastChar()==="0") return;
+
     expression+=n;
     result=expression;
 }
@@ -70,7 +104,6 @@ function appendNumber(n) {
 function appendOperator(op) {
     // Si no hay nada, solo permitimos empezar por "-"
 
-    // No permitir dos operadores seguidos
     if (expression===""){
         if (op==="-"){
             expression="-";
@@ -78,33 +111,79 @@ function appendOperator(op) {
         }
         return;
     }
+
+    // No permitir dos operadores seguidos
+
     if (isOperator(lastChar())) return;
+
     expression+=op;
-    console.log(`Expresión completo: ${expression}`);
-    console.log(`Últumo carácter: ${lastChar()}`);
+    result=expression;
 }
 
 function appendDecimal() {
     // Si está vacío, empezamos por "0."
+    let addDecimal = true;
+
+    if(expression==="") {
+        expression="0.";
+        addDecimal=false;
+    }
 
     // Si el último es operador, añadimos "0."
 
+    if (isOperator(lastChar())) {
+        expression+="0.";
+        addDecimal=false;
+    }
+
     // Evitar 2 puntos decimales en el mismo número
 
+    if (lastChar()===".") addDecimal=false;
+
+    if (getCurrentNumberChunk().includes(".")) addDecimal=false;
+
+    if (addDecimal) expression+=".";
+
+
+    result=expression;
+    updateDisplay();
 }
 
 function calculate() {
+
     // No calcular si termina en operador
+
 
     // Evaluación segura "básica" porque:
     // - Solo permitimos números, + - * / y puntos controlados.
     // - Aun así, en proyectos reales usarías un parser propio.
-    result = eval(expression);
-    expression = result;
 
     // División por cero (Infinity) o resultado no válido
 
     // Redondeo suave para evitar números larguísimos por decimales
+
+    const operationExpression = expression;
+
+    let operationResult = eval(expression);
+
+    if (isOperator(lastChar())) return;
+
+    if (isNaN(operationResult) || operationResult===Infinity) {
+        alert("El resultado no se puede procesar.");
+        return;
+    }
+    operationResult = Math.trunc(operationResult*10000) / 10000;
+    result = String(operationResult);
+    expression = result;
+
+    for (let index = 0; index < history.length; index++) {
+        console.log(`Entrada ${index} antes: ${history[index]}`)
+        if (history[index]===undefined) {
+            history[index] = `${operationExpression} = ${result}`;
+            console.log(`Entrada ${index} después: ${history[index]}`)
+            break;
+        }
+    }
 
     updateDisplay();
 }
