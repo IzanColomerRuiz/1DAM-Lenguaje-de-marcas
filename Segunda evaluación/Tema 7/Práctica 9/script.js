@@ -95,7 +95,7 @@ function appendNumber(n) {
         return;
     }
 
-    if (getCurrentNumberChunk().includes(".") && lastChar()==="0") return;
+    if (!getCurrentNumberChunk().includes(".") && lastChar()==="0") return;
 
     expression+=n;
     result=expression;
